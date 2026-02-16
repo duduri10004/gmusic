@@ -1,0 +1,26 @@
+name: Deploy gmusic
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: SSH and Deploy
+        uses: appleboy/ssh-action@v0.1.10
+        with:
+          host: 112.216.53.226
+          username: chals
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          script: |
+            cd /home/chals/gmusic
+            git pull origin main
+            docker stop gmusic || true
+            docker rm gmusic || true
+            docker build -t gmusic .
+            docker run -d --name gmusic -p 50040:80 gmusic
+
