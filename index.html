@@ -3,9 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <title>GANDAMUSIC</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #0d0d0d;
+            color: #ffffff;
+        }
+        header {
+            padding: 100px 20px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 50px;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+        p {
+            color: #bbbbbb;
+            font-size: 18px;
+        }
+        section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .divider {
+            width: 50px;
+            height: 2px;
+            background: #ffffff;
+            margin: 40px auto;
+        }
+        .portfolio {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .box {
+            width: 250px;
+            height: 200px;
+            background: #1a1a1a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+            border: 1px solid #333;
+        }
+        footer {
+            padding: 40px;
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+        }
+        a.button {
+            display: inline-block;
+            padding: 12px 30px;
+            border: 1px solid #ffffff;
+            color: #ffffff;
+            text-decoration: none;
+            margin-top: 30px;
+        }
+        a.button:hover {
+            background: #ffffff;
+            color: #000000;
+        }
+    </style>
 </head>
 <body>
-    <h1>GANDAMUSIC - 음악 제작 스튜디오</h1>
+
+<header>
+    <h1>GANDAMUSIC</h1>
+    <p>감정을 소리로 연결합니다</p>
+    <a href="#" class="button">문의하기</a>
+</header>
+
+<section>
+    <div class="divider"></div>
+    <h2>Studio Works</h2>
+    <p>Mixing · Mastering · Beat Production</p>
+
+    <div class="portfolio">
+        <div class="box">Track 01</div>
+        <div class="box">Track 02</div>
+        <div class="box">Track 03</div>
+    </div>
+</section>
+
+<footer>
+    © 2026 GANDAMUSIC Studio
+</footer>
+
 </body>
 </html>
-
